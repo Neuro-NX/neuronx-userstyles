@@ -1,0 +1,76 @@
+@-moz-document domain("spankbang.com") {
+body {
+    background-color: #121212;
+}
+
+/* UX: Reduce brightness of video info text.*/
+.video-item .text-secondary,
+.js-video-item .text-secondary,
+.js-media-list .text-secondary,
+.details .bottom p {
+    color: #8d8b87;
+}
+
+/* UX: Reduce video thumbnail intensity */
+/* .js-video-item a, .video-item a { */
+/*      filter: blur(0px) brightness(1) contrast(0.9) saturate(0.8); */
+/* } */
+/* .js-video-item a:hover, .video-item a:hover { */
+/*      filter: blur(0px) brightness(1) contrast(1) saturate(0.8); */
+/* } */
+
+header.main-header {
+    background-color: #1a2832 !important;
+}
+
+header.header-nav {
+    background-color: #101920 !important;
+}
+
+header.main-header .bg-surface-accent-quaternary input {
+    background-color: #223543 !important;
+}
+
+
+header.main-header .bg-surface-accent-quaternary input:focus {
+    background-color: #111a21 !important;
+}
+
+.ft-button-bordered {
+    border-color: #34495f !important;
+}
+
+.ft-button-bordered:hover {
+    background-color: #123144 !important;
+}
+
+
+/* Hide age verification measures */
+.strong-blur {
+    filter: none !important;
+}
+
+/* scroll-hijacking TODO: more specificity */
+#body-html:has(.fixed) {
+    position: inherit !important;
+}
+
+/* 3 column grid */
+/* .desktop .video-list.six-col, */
+/* .desktop #video .left section.user_uploads .video-list { */
+/*     --video-list-columns: 3 !important; */
+/* } */
+/* .grid-cols-6 { */
+/*     grid-template-columns: repeat(3, minmax(0, 1fr)) !important; */
+/* } */
+/* Portrait videos to be fullsize */
+/* .js-media-list .aspect-video { */
+/*     aspect-ratio: inherit !important; */
+/* } */
+/* .video-list .video-item .thumb picture { */
+/*     padding: 150% 25% 0 0; */
+/* } */
+/* .video-list .video-item .thumb picture img.cover { */
+/*     object-fit: fill; */
+/* } */
+}
